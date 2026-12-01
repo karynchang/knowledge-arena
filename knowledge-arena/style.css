@@ -307,3 +307,10 @@ button.secondary-action{background:#E5E7EB;color:#4B5563;border:1px solid #E5E7E
 
 /* V17 scoped answer layout and return control */
 .inline-answer-grid .inline-option,.inline-answer-grid .answer,.option-text{min-width:0;max-width:100%;overflow-wrap:anywhere;white-space:normal;height:auto}.inline-answer-grid .inline-option{display:flex;flex-direction:column}.inline-answer-grid .answer{white-space:normal}.option-text{line-height:1.5;white-space:pre-wrap}.return-explanation{background:#EDE9FA!important;color:#51439A!important;border:1px solid #D6CDEE!important;box-shadow:none!important}.return-explanation:hover{background:#E4DEF6!important}
+
+/* V18: normal flow centered; exceptional settled-question actions grouped below. */
+.early-finish-actions{flex-wrap:wrap;align-items:center;margin-top:12px;padding-top:10px;gap:10px}
+.early-finish-actions>button{margin:0!important;min-height:44px}
+#voidSettled{background:transparent;color:#4a4b58;border:1px solid #aaaab5;box-shadow:none;padding:10px 18px}
+#voidSettled:hover:not(:disabled){background:#fff9;filter:none}
+@media(min-width:1000px){body[data-stage="question"] #app:not(.with-join-qr),body[data-stage="paused"] #app:not(.with-join-qr),body[data-stage="reveal"] #app:not(.with-join-qr){max-width:1160px}}
