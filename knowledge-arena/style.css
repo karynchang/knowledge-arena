@@ -297,3 +297,10 @@ button.secondary-action{background:#E5E7EB;color:#4B5563;border:1px solid #E5E7E
 #historyPanel .history-card .tools>a.action-link{display:inline-flex;align-items:center;justify-content:center;background:#EDE9FA;color:#51439A;border:1px solid #D6CDEE;border-radius:12px;padding:10px 14px;min-height:44px;font:inherit;font-size:14px;font-weight:700;line-height:1.4;box-shadow:none;text-decoration:none;}
 #historyPanel .history-card .tools>a.action-link:hover{background:#E4DEF6;}
 #historyPanel .history-card .tools>a.action-link:focus-visible{outline:2px solid #51439A;outline-offset:2px;}
+
+/* V16: scoped multi-answer selection only */
+#multiCorrect .multi-correct-row{display:flex;align-items:center;gap:8px;margin:8px 0}
+#multiCorrect input[type=checkbox]{appearance:none;-webkit-appearance:none;display:block;flex:0 0 20px;width:20px;height:20px;min-width:20px;min-height:20px;margin:0;padding:0;border:1px solid #d1d1d1;border-radius:50%;background:#fff;box-shadow:none;cursor:pointer}
+#multiCorrect input[type=checkbox]:checked{border-color:#25272d;background:#25272d url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M5 10l3.5 3.5L15 7' fill='none' stroke='white' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/20px 20px no-repeat}
+#multiCorrect input[type=checkbox]:focus-visible{outline:2px solid #2455a6;outline-offset:3px}
+.phonepreview .answer.is-selected{outline:3px solid #6554c7;outline-offset:-3px}
