@@ -304,3 +304,6 @@ button.secondary-action{background:#E5E7EB;color:#4B5563;border:1px solid #E5E7E
 #multiCorrect input[type=checkbox]:checked{border-color:#25272d;background:#25272d url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M5 10l3.5 3.5L15 7' fill='none' stroke='white' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/20px 20px no-repeat}
 #multiCorrect input[type=checkbox]:focus-visible{outline:2px solid #2455a6;outline-offset:3px}
 .phonepreview .answer.is-selected{outline:3px solid #6554c7;outline-offset:-3px}
+
+/* V17 scoped answer layout and return control */
+.inline-answer-grid .inline-option,.inline-answer-grid .answer,.option-text{min-width:0;max-width:100%;overflow-wrap:anywhere;white-space:normal;height:auto}.inline-answer-grid .inline-option{display:flex;flex-direction:column}.inline-answer-grid .answer{white-space:normal}.option-text{line-height:1.5;white-space:pre-wrap}.return-explanation{background:#EDE9FA!important;color:#51439A!important;border:1px solid #D6CDEE!important;box-shadow:none!important}.return-explanation:hover{background:#E4DEF6!important}
