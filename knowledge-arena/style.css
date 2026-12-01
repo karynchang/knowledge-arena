@@ -385,3 +385,8 @@ p>.option-layout{display:inline-grid;width:auto;max-width:100%;vertical-align:mi
 /* The eligible-person count is secondary metadata, not a fourth heading. */
 .arena-info-card .arena-info-heading.question-stats-heading>span:not(.explain-chevron){font-size:13px!important;font-weight:400!important;margin-left:auto;color:#363B42!important;white-space:nowrap}
 @media(max-width:750px){.arena-info-card .arena-info-heading.question-stats-heading>span:not(.explain-chevron){font-size:12px!important}}
+
+/* V20.1: special-award rules only; retain existing muted typography. */
+.award-rule-list{list-style:disc outside;text-align:left;margin:1em 0;padding-inline-start:1.4em;font-weight:400;line-height:1.5;overflow-wrap:anywhere}
+.award-rule-list>li+li{margin-top:.4em}
+.award-rule-list>li>strong{font-weight:700}

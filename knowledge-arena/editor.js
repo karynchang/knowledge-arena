@@ -1,4 +1,4 @@
-import {readQuestionRows} from './excel-import.js?v=20.0';
+import {readQuestionRows} from './excel-import.js?v=20.1';
 const KEY='arena-banks-v3';
 const types=['單選題','是非題','排序題','圖片辨識題','複選題'];
 const letters='ABCD';

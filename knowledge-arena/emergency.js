@@ -1,5 +1,5 @@
 // V20: host-only, acknowledged settlement snapshots. No database reads or writes.
-import {finalView,historySummary,scoreRows,analysisRows,personalRows,awardRows} from './result-view.js?v=20.0';
+import {finalView,historySummary,scoreRows,analysisRows,personalRows,awardRows} from './result-view.js?v=20.1';
 const clone=x=>JSON.parse(JSON.stringify(x));
 const escape=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 export function snapshotOf(r,scope){
