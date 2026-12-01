@@ -59,7 +59,7 @@
             "$uid": {
               ".read": "auth != null && auth.uid === $uid && (root.child('rooms').child($room).child('state').child('version').val() === 10 && root.child('rooms').child($room).child('state').child('expiresAt').val() > now && root.child('rooms').child($room).child('state').child('stage').val() !== 'closed')",
               ".write": "auth != null && (root.child('rooms').child($room).child('state').child('version').val() === 10 && root.child('rooms').child($room).child('state').child('expiresAt').val() > now && root.child('rooms').child($room).child('state').child('stage').val() !== 'closed') && root.child('rooms').child($room).child('players').child(auth.uid).exists() && auth.uid === $uid && !data.exists() && root.child('rooms').child($room).child('state').child('stage').val() === 'question' && $index === (root.child('rooms').child($room).child('state').child('index').val() + '') && now < root.child('rooms').child($room).child('state').child('deadline').val() && now < root.child('rooms').child($room).child('state').child('control').child('until').val() && root.child('rooms').child($room).child('players').child($uid).child('joinedIndex').val() <= root.child('rooms').child($room).child('state').child('index').val()",
-              ".validate": "newData.hasChildren(['choice','at']) && (!(root.child('rooms').child($room).child('state').child('privacyV15').val() === true) || newData.parent().parent().parent().child('answerReceipts').child($index).child($uid).val() === true)",
+              ".validate": "newData.hasChildren(['choice','at']) && (!(root.child('rooms').child($room).child('state').child('privacyV15').val() === true) || newData.parent().parent().parent().child('answerReceipts').child($index).child($uid).val() === true) && ((auth != null && root.child('rooms').child($room).child('owner').val() === auth.uid && auth.token.firebase.sign_in_provider === 'google.com') || (newData.child('attempt').val() === root.child('rooms').child($room).child('state').child('attempt').val()))",
               "at": {
                 ".validate": "newData.isNumber() && (newData.val() === now || newData.val() === data.val() || (auth != null && root.child('rooms').child($room).child('owner').val() === auth.uid && auth.token.firebase.sign_in_provider === 'google.com'))"
               },
@@ -71,6 +71,9 @@
               },
               "$other": {
                 ".validate": false
+              },
+              "attempt": {
+                ".validate": "newData.isString() && newData.val().length === 36 && ((auth != null && root.child('rooms').child($room).child('owner').val() === auth.uid && auth.token.firebase.sign_in_provider === 'google.com') || newData.val() === root.child('rooms').child($room).child('state').child('attempt').val())"
               }
             }
           }
