@@ -314,3 +314,27 @@ button.secondary-action{background:#E5E7EB;color:#4B5563;border:1px solid #E5E7E
 #voidSettled{background:transparent;color:#4a4b58;border:1px solid #aaaab5;box-shadow:none;padding:10px 18px}
 #voidSettled:hover:not(:disabled){background:#fff9;filter:none}
 @media(min-width:1000px){body[data-stage="question"] #app:not(.with-join-qr),body[data-stage="paused"] #app:not(.with-join-qr),body[data-stage="reveal"] #app:not(.with-join-qr){max-width:1160px}}
+
+/* V18.1: scoped question/answer layout. Rich text keeps colors, sizes and explicit line breaks. */
+.quiz-question,.quiz-question.question-medium,.quiz-question.question-long,.quiz-question.question-xl,.quiz-question *{text-align:left!important}
+.option-layout{display:grid;grid-template-columns:max-content minmax(0,1fr);width:100%;min-width:0;max-width:100%;box-sizing:border-box;align-items:start;text-align:left;gap:.45em}
+.option-layout .option-number{flex:none;align-self:start;font-weight:700;box-sizing:border-box}
+.option-layout .option-text{width:100%;min-width:0;max-width:100%;white-space:pre-wrap;overflow-wrap:anywhere;word-break:normal;text-wrap:wrap;line-height:1.5}
+.option-layout .option-text,.option-layout .option-text *{text-align:left!important;font-weight:700!important}
+.option-layout .option-text .quiz-rich{display:block;min-width:0;width:100%;overflow-wrap:anywhere;white-space:pre-wrap}
+.answer .option-layout{align-items:start}
+.solution-list{display:grid;gap:12px;width:100%;min-width:0;max-width:100%;text-align:left}
+.solution-row{display:grid;min-width:0;gap:4px;width:100%}
+.solution-arrow{font-size:.8em;color:#59677b;padding-inline-start:.55em}
+.solution-list .option-layout,.option-stat-line .option-layout{gap:12px;align-items:start}
+.solution-list .option-number,.option-stat-line .option-number{background:#EDE9FA;color:#51439A;border:1px solid #D6CDEE;border-radius:8px;width:38px;height:38px;font-size:.8em}
+.review-answer .solution-list .option-number,.option-stat-line .option-number,.phonepreview ~ p .solution-list .option-number{width:24px;height:24px;border-radius:6px;font-size:14px}
+.solution-panel h2{margin-inline:0;min-width:0;text-align:left}
+.review-answer{grid-template-columns:minmax(0,1fr);min-width:0}
+.review-answer>div{min-width:0}
+.option-stat-line{align-items:start;min-width:0}
+.option-stat-line>.option-layout{flex:1 1 0;min-width:0;width:auto}
+.option-stat-line>b{flex:0 0 auto;white-space:nowrap;font-weight:400}
+/* The in-progress sorting sequence stays inline, rather than becoming full-width cards. */
+p>.option-layout{display:inline-grid;width:auto;max-width:100%;vertical-align:middle}
+@media(max-width:750px){.solution-list .option-number{width:32px;height:32px}.solution-list .option-layout,.option-stat-line .option-layout{gap:8px}.review-answer .solution-list .option-number,.option-stat-line .option-number{width:24px;height:24px}}
