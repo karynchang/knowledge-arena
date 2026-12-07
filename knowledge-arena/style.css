@@ -399,3 +399,14 @@ p>.option-layout{display:inline-grid;width:auto;max-width:100%;vertical-align:mi
 
 /* V21.0 grouped host reveal names: scoped to expanded name panel. */
 .reveal-name-groups{display:grid;gap:10px;min-width:0}.reveal-name-group{min-width:0}.reveal-name-group+.reveal-name-group{border-top:1px solid #DADDE5;padding-top:10px}.reveal-name-group-heading{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:6px;font-size:13px}.reveal-name-group-heading strong{font-weight:700}
+
+/* V21.1: sorting-only complete combination rows; reuse H tokens and existing name panels. */
+.sorting-distribution-panel .sorting-combination-line{display:flex;align-items:center;gap:8px;margin:0 0 6px;min-width:0}
+.sorting-distribution-panel .sorting-combination{display:flex;flex:1 1 0;min-width:0;align-items:center;flex-wrap:wrap;gap:6px}
+.sorting-combination-token{display:inline-flex;flex:0 0 auto;align-items:center;justify-content:center}
+.sorting-combination-token .option-number{display:inline-flex;align-items:center;justify-content:center;box-sizing:border-box;line-height:1;flex:none;font-weight:700}
+.sorting-combination-arrow{color:#59677B;flex:none;font-size:14px;line-height:1}
+.sorting-correct{display:inline-flex;flex:none;color:#508666;align-items:center}
+.sorting-distribution-panel .sorting-combination-row{min-width:0;margin-bottom:12px}
+.sorting-distribution-panel .sorting-summary{text-align:center;font-size:13px;margin:8px 0 0;overflow-wrap:anywhere}
+@media(max-width:600px){.sorting-distribution-panel .sorting-combination{gap:4px}.sorting-distribution-panel .sorting-combination-line{gap:4px}.sorting-combination-arrow{font-size:12px}}
