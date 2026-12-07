@@ -390,3 +390,12 @@ p>.option-layout{display:inline-grid;width:auto;max-width:100%;vertical-align:mi
 .award-rule-list{list-style:disc outside;text-align:left;margin:1em 0;padding-inline-start:1.4em;font-weight:400;line-height:1.5;overflow-wrap:anywhere}
 .award-rule-list>li+li{margin-top:.4em}
 .award-rule-list>li>strong{font-weight:700}
+
+/* V21: confirmed host-only reveal names; leave original cards and chart bars unchanged. */
+.distribution-panel .reveal-names-toggle{display:inline-flex;align-items:center;justify-content:center;flex:0 0 32px;width:32px;height:32px;min-height:32px;padding:0;margin:0;border:0;background:transparent;color:#59677B;border-radius:6px;box-shadow:none;transform:none;cursor:pointer}
+.distribution-panel .reveal-names-toggle:hover{background:#EDE9FA;color:#51439A;transform:none}.distribution-panel .reveal-names-toggle:focus-visible{outline:2px solid #6554B8;outline-offset:2px}.distribution-panel .reveal-names-toggle[aria-expanded="true"] svg{transform:rotate(180deg)}
+.reveal-names-panel{margin:6px 0 12px;padding:10px 12px;border-radius:9px;background:#F6F6FA;text-align:left;min-width:0;max-width:100%;overflow-wrap:anywhere}.reveal-names-panel[hidden]{display:none!important}.reveal-names-label{display:block;font-size:13px;margin-bottom:6px}.reveal-names-panel p{font-size:13px;margin:0}.reveal-name-chips{display:flex;flex-wrap:wrap;gap:6px;min-width:0;align-items:flex-start}.reveal-name-chips .name-chip{display:block;max-width:100%;min-width:0;margin:0;white-space:normal;overflow-wrap:anywhere;word-break:break-word;line-height:1.45;text-align:left}
+@media(max-width:600px){.distribution-panel .reveal-names-toggle{flex-basis:30px;width:30px;height:30px;min-height:30px}.reveal-names-panel{padding:8px 10px}}
+
+/* V21.0 grouped host reveal names: scoped to expanded name panel. */
+.reveal-name-groups{display:grid;gap:10px;min-width:0}.reveal-name-group{min-width:0}.reveal-name-group+.reveal-name-group{border-top:1px solid #DADDE5;padding-top:10px}.reveal-name-group-heading{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:6px;font-size:13px}.reveal-name-group-heading strong{font-weight:700}
